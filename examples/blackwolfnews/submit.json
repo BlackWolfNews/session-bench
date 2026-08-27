@@ -1,0 +1,157 @@
+{
+  "schema": "session-bench/v1",
+  "tool_version": "0.1.0",
+  "brand": "@BlackWolfNews",
+  "ts": "2026-08-27T06:30:00.623116+00:00",
+  "handle": "@BlackWolfNews",
+  "quotes_included": false,
+  "transcripts_included": false,
+  "rankings": {
+    "n_scored": 1226,
+    "n_null": 42,
+    "overall": {
+      "n": 1226,
+      "avg": 3.39,
+      "win_rate": 48.6,
+      "pain_rate": 21.9
+    },
+    "by_harness": [
+      {
+        "key": "grok-tui",
+        "n": 226,
+        "avg": 3.51,
+        "win_rate": 54.4,
+        "pain_rate": 10.6,
+        "low_confidence": false
+      },
+      {
+        "key": "cursor",
+        "n": 884,
+        "avg": 3.42,
+        "win_rate": 50.1,
+        "pain_rate": 22.9,
+        "low_confidence": false
+      },
+      {
+        "key": "zed",
+        "n": 106,
+        "avg": 3.0,
+        "win_rate": 27.4,
+        "pain_rate": 34.9,
+        "low_confidence": false
+      },
+      {
+        "key": "opencode",
+        "n": 10,
+        "avg": 2.5,
+        "win_rate": 10.0,
+        "pain_rate": 50.0,
+        "low_confidence": false
+      }
+    ],
+    "by_task": [
+      {
+        "key": "brainstorm",
+        "n": 20,
+        "avg": 3.8,
+        "win_rate": 70.0,
+        "pain_rate": 0.0,
+        "low_confidence": false
+      },
+      {
+        "key": "content",
+        "n": 36,
+        "avg": 3.69,
+        "win_rate": 58.3,
+        "pain_rate": 13.9,
+        "low_confidence": false
+      },
+      {
+        "key": "planning",
+        "n": 196,
+        "avg": 3.66,
+        "win_rate": 64.3,
+        "pain_rate": 7.7,
+        "low_confidence": false
+      },
+      {
+        "key": "review",
+        "n": 51,
+        "avg": 3.63,
+        "win_rate": 58.8,
+        "pain_rate": 7.8,
+        "low_confidence": false
+      },
+      {
+        "key": "design",
+        "n": 118,
+        "avg": 3.57,
+        "win_rate": 54.2,
+        "pain_rate": 15.3,
+        "low_confidence": false
+      },
+      {
+        "key": "other",
+        "n": 264,
+        "avg": 3.49,
+        "win_rate": 50.8,
+        "pain_rate": 19.7,
+        "low_confidence": false
+      },
+      {
+        "key": "debug",
+        "n": 187,
+        "avg": 3.17,
+        "win_rate": 33.7,
+        "pain_rate": 23.0,
+        "low_confidence": false
+      },
+      {
+        "key": "build",
+        "n": 354,
+        "avg": 3.14,
+        "win_rate": 40.7,
+        "pain_rate": 37.0,
+        "low_confidence": false
+      }
+    ],
+    "by_mode": [
+      {
+        "key": "agent_thinks_user_decides",
+        "n": 768,
+        "avg": 3.46,
+        "win_rate": 54.2,
+        "pain_rate": 20.6,
+        "low_confidence": false
+      },
+      {
+        "key": "unclear",
+        "n": 116,
+        "avg": 3.31,
+        "win_rate": 37.9,
+        "pain_rate": 25.0,
+        "low_confidence": false
+      },
+      {
+        "key": "needs_taste_or_rescue",
+        "n": 342,
+        "avg": 3.27,
+        "win_rate": 39.8,
+        "pain_rate": 23.7,
+        "low_confidence": false
+      }
+    ],
+    "doom": {
+      "sessions_with_3plus_corrections": 11,
+      "recover_rate": 18.2
+    }
+  },
+  "tokens": {
+    "session_tokens_est": 1054409,
+    "analysis_tokens": 728264,
+    "analysis_tokens_reported": null,
+    "total_tokens_est": 1782673,
+    "session_usd_est": null,
+    "analysis_usd_est": null
+  }
+}

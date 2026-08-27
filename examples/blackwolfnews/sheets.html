@@ -1,0 +1,105 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'/><title>session-bench</title><style>
+:root {
+  --bg: #16191d; --card: #1c2026; --text: #f3eee4; --muted: #8b939c;
+  --line: #2a3038; --teal: #6ee7d8; --coral: #f08a7a; --star: #e6c56e;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); }
+body { font-family: "Source Sans 3", "Segoe UI", Helvetica, sans-serif; padding: 48px 28px 80px; }
+.sheet {
+  max-width: 980px; margin: 0 auto 56px; padding: 36px 40px 28px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+}
+.sheet.card-page {
+  margin: 0; max-width: none; min-height: 100vh; border-radius: 0; border: none;
+  display: flex; flex-direction: column;
+}
+.sheet.card-page .foot { margin-top: auto; }
+.kicker { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); font-weight: 600; margin-bottom: 10px; }
+h1 { font-family: Palatino, "Iowan Old Style", Georgia, serif; font-weight: 600; font-size: 34px; line-height: 1.15; margin: 0 0 18px; }
+.lede { color: var(--muted); font-size: 15.5px; line-height: 1.55; margin: 0 0 28px; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); padding: 0 8px 10px 0; border-bottom: 1px solid var(--line); }
+td { padding: 13px 8px 13px 0; border-bottom: 1px solid var(--line); vertical-align: middle; font-size: 15px; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.bars { display: flex; gap: 8px; align-items: center; min-width: 180px; }
+.bar { height: 8px; border-radius: 99px; display: inline-block; }
+.bar.win { background: var(--teal); }
+.bar.pain { background: var(--coral); }
+.pct { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; min-width: 72px; }
+.star { color: var(--star); font-size: 12px; margin-left: 4px; }
+.statrow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin: 8px 0 22px; }
+.stat { background: #14171b; border: 1px solid var(--line); border-radius: 12px; padding: 18px 16px; }
+.stat .n { font-size: 36px; font-family: Palatino, Georgia, serif; color: var(--coral); }
+.stat .n.teal { color: var(--teal); }
+.stat .l { color: var(--muted); font-size: 13px; margin-top: 6px; line-height: 1.4; }
+.note { color: var(--muted); font-size: 13.5px; margin-top: 18px; line-height: 1.5; }
+.foot { color: #6d757e; font-size: 12px; margin-top: 22px; text-align: right; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+.box { background: #14171b; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.box h2 { margin: 0 0 10px; font-size: 34px; font-family: Palatino, Georgia, serif; color: var(--teal); }
+.box p { margin: 0; color: var(--muted); font-size: 14px; }
+.quote { font-style: italic; color: #d7d0c4; }
+ul.play { padding-left: 18px; }
+ul.play li { margin: 8px 0; line-height: 1.45; }
+pre.prompt {
+  background: #14171b; border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 16px; white-space: pre-wrap; font-size: 13.2px; line-height: 1.5;
+  color: #d7d0c4; overflow-wrap: anywhere; font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+</style></head><body style=''><section class="sheet" id="s01"><div class="kicker">01 · what's in this report</div><h1>1226 scored agent episodes.</h1>
+    <p class="lede">1226 scored product episodes
+    (42 null: no reply). Token burn (est.): session logs 1,054,409 · this analysis 728,264 · total 1,782,673.</p>
+    <table>
+      <tr><th>Cut</th><th>What the logs showed</th></tr>
+      <tr><td>Corrections</td><td>3+ pain sessions: 11.
+        Ended on a 4–5: 18.2%</td></tr>
+      <tr><td>Harness spread</td><td>1.01 points between best and worst CLI.</td></tr>
+      <tr><td>First message</td><td>Clear vs vague: 0.06 points.</td></tr>
+      <tr><td>Scoring</td><td>Avg 3.39. Win 48.6% / pain 21.9%.</td></tr>
+    </table>
+    <div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s02"><div class="kicker">02 · start with the task</div><h1>The CLI + model I accepted depended on the job.</h1><p class="lede">Best CLI + model for the job. ★ means under 8 scored episodes.</p>
+    <table><tr><th>If the task is…</th><th>Best for me</th><th class="num">Rating /5</th><th>Win vs pain</th></tr><tr><td>planning</td><td>cursor · cursor-agent</td><td class='num'>3.75</td><td><div class="bars"><span class="bar win" style="width:67.5px"></span><span class="bar pain" style="width:6.3px"></span><span class="pct">68 / 6</span></div></td></tr><tr><td>brainstorm</td><td>cursor · cursor-agent</td><td class='num'>3.91</td><td><div class="bars"><span class="bar win" style="width:72.7px"></span><span class="bar pain" style="width:2px"></span><span class="pct">73 / 0</span></div></td></tr><tr><td>build</td><td>grok-tui · grok-4.6</td><td class='num'>3.59</td><td><div class="bars"><span class="bar win" style="width:62.5px"></span><span class="bar pain" style="width:6.2px"></span><span class="pct">62 / 6</span></div></td></tr><tr><td>review</td><td>cursor · cursor-agent</td><td class='num'>3.76</td><td><div class="bars"><span class="bar win" style="width:64.7px"></span><span class="bar pain" style="width:2.9px"></span><span class="pct">65 / 3</span></div></td></tr><tr><td>debug</td><td>grok-tui · grok-4.6</td><td class='num'>3.31</td><td><div class="bars"><span class="bar win" style="width:25.0px"></span><span class="bar pain" style="width:2px"></span><span class="pct">25 / 0</span></div></td></tr><tr><td>design</td><td>cursor · cursor-agent</td><td class='num'>3.57</td><td><div class="bars"><span class="bar win" style="width:54.2px"></span><span class="bar pain" style="width:14.6px"></span><span class="pct">54 / 15</span></div></td></tr><tr><td>content</td><td>cursor · cursor-agent</td><td class='num'>3.73</td><td><div class="bars"><span class="bar win" style="width:61.5px"></span><span class="bar pain" style="width:19.2px"></span><span class="pct">62 / 19</span></div></td></tr><tr><td>other</td><td>grok-tui · grok-4.6</td><td class='num'>3.80</td><td><div class="bars"><span class="bar win" style="width:73.3px"></span><span class="bar pain" style="width:10.0px"></span><span class="pct">73 / 10</span></div></td></tr></table><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s03"><div class="kicker">03 · first message vs CLI</div><h1>First message vs the tool, on this corpus.</h1><p class="lede">First-message pattern vs CLI choice on this corpus.</p>
+    <table><tr><th>Session first-message</th><th class="num">Scored</th><th class="num">Rating /5</th><th>Win vs pain</th></tr><tr><td>goal constraints</td><td class='num'>663</td><td class='num'>3.44</td><td><div class="bars"><span class="bar win" style="width:51.7px"></span><span class="bar pain" style="width:19.8px"></span><span class="pct">52 / 20</span></div></td></tr><tr><td>plan first</td><td class='num'>259</td><td class='num'>3.32</td><td><div class="bars"><span class="bar win" style="width:42.1px"></span><span class="bar pain" style="width:22.4px"></span><span class="pct">42 / 22</span></div></td></tr><tr><td>vague oneliner</td><td class='num'>208</td><td class='num'>3.38</td><td><div class="bars"><span class="bar win" style="width:47.1px"></span><span class="bar pain" style="width:26.9px"></span><span class="pct">47 / 27</span></div></td></tr><tr><td>other</td><td class='num'>96</td><td class='num'>3.28</td><td><div class="bars"><span class="bar win" style="width:47.9px"></span><span class="bar pain" style="width:24.0px"></span><span class="pct">48 / 24</span></div></td></tr></table>
+    <div class="pair" style="margin-top:22px">
+      <div class="box"><h2>1.01</h2><p>points between best and worst harness.</p><table style="margin-top:12px"><tr><td>grok-tui</td><td class='num'>3.51</td><td class='num'>226</td></tr><tr><td>cursor</td><td class='num'>3.42</td><td class='num'>884</td></tr><tr><td>zed</td><td class='num'>3.00</td><td class='num'>106</td></tr><tr><td>opencode</td><td class='num'>2.50</td><td class='num'>10</td></tr></table></div>
+      <div class="box"><h2>0.06</h2><p>clear vs vague. Goal+constraints 3.44 · vague 3.38.</p></div>
+    </div><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s04"><div class="kicker">04 · the correction doom loop</div><h1>After the third correction, restart.</h1><p class="lede">After the third correction, restart. Session grain.</p>
+    <div class="statrow">
+      <div class="stat"><div class="n">18.2%</div>
+        <div class="l">of 3+ correction sessions still ended on a 4–5</div></div>
+      <div class="stat"><div class="n teal">11</div>
+        <div class="l">sessions that pushed past 3 pain replies</div></div>
+      <div class="stat"><div class="n">3.37</div>
+        <div class="l">avg after the third correction</div></div>
+    </div><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s05"><div class="kicker">05 · design deep-dive</div><h1>Taste is not a model swap.</h1><p class="lede">Design / UI only. A screenshot + layout plan before code beats a model swap.</p>
+    <table><tr><th>On…</th><th class="num">Scored</th><th class="num">Rating /5</th><th class="num">Pain</th></tr>
+    <tr><td>grok-tui</td><td class='num'>19</td><td class='num'>3.58</td><td class='num'>15.8%</td></tr><tr><td>cursor</td><td class='num'>96</td><td class='num'>3.57</td><td class='num'>14.6%</td></tr><tr><td>zed</td><td class='num'>3</td><td class='num'>3.33 <span class="star">★</span></td><td class='num'>33.3%</td></tr></table><p class='quote'>“they skip a column between each one, spacing them too far apart”</p><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s06"><div class="kicker">06 · what scored high vs low</div><h1>Planning vs debug vs design.</h1><p class="lede">Agent thinks, I decide 3.46. Needs taste or a rescue 3.27.</p>
+    <table><tr><th>Task</th><th class="num">Scored</th><th class="num">Rating /5</th><th>Win vs pain</th></tr><tr><td>brainstorm</td><td class='num'>20</td><td class='num'>3.80</td><td><div class="bars"><span class="bar win" style="width:70.0px"></span><span class="bar pain" style="width:2px"></span><span class="pct">70 / 0</span></div></td></tr><tr><td>content</td><td class='num'>36</td><td class='num'>3.69</td><td><div class="bars"><span class="bar win" style="width:58.3px"></span><span class="bar pain" style="width:13.9px"></span><span class="pct">58 / 14</span></div></td></tr><tr><td>planning</td><td class='num'>196</td><td class='num'>3.66</td><td><div class="bars"><span class="bar win" style="width:64.3px"></span><span class="bar pain" style="width:7.7px"></span><span class="pct">64 / 8</span></div></td></tr><tr><td>review</td><td class='num'>51</td><td class='num'>3.63</td><td><div class="bars"><span class="bar win" style="width:58.8px"></span><span class="bar pain" style="width:7.8px"></span><span class="pct">59 / 8</span></div></td></tr><tr><td>design</td><td class='num'>118</td><td class='num'>3.57</td><td><div class="bars"><span class="bar win" style="width:54.2px"></span><span class="bar pain" style="width:15.3px"></span><span class="pct">54 / 15</span></div></td></tr><tr><td>other</td><td class='num'>264</td><td class='num'>3.49</td><td><div class="bars"><span class="bar win" style="width:50.8px"></span><span class="bar pain" style="width:19.7px"></span><span class="pct">51 / 20</span></div></td></tr><tr><td>debug</td><td class='num'>187</td><td class='num'>3.17</td><td><div class="bars"><span class="bar win" style="width:33.7px"></span><span class="bar pain" style="width:23.0px"></span><span class="pct">34 / 23</span></div></td></tr><tr><td>build</td><td class='num'>354</td><td class='num'>3.14</td><td><div class="bars"><span class="bar win" style="width:40.7px"></span><span class="bar pain" style="width:37.0px"></span><span class="pct">41 / 37</span></div></td></tr></table><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s07"><div class="kicker">07 · how scoring worked</div><h1>Good and bad were decided by my own replies.</h1><p class="lede">Good and bad were decided by my own replies. No reply = no score.</p>
+    <ul class="play">
+      <li><b>Win (4–5):</b> next message accepted, or a new task with no rework.</li>
+      <li><b>Pain (1–2):</b> I corrected, interrupted, re-explained, or got frustrated.</li>
+      <li><b>Null:</b> 42 episodes. Silence was not treated as “it worked”.</li>
+      <li><b>Harsh:</b> overall 3.39. Histogram: 1→4, 2→264, 3→362, 4→439, 5→157.</li>
+    </ul><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s08"><div class="kicker">08 · quotes</div><h1>What I actually typed when it hurt.</h1><p class="lede">Repeated complaint quotes (path dumps stripped). Five next-session moves stay in the private report.</p>
+    <ul class="play quote"><li>“I would like to install graphify into this project”</li><li>“OK, I found some basic errors. Let’s fix them”</li><li>“I am using the Zed IDE”</li><li>“they skip a column between each one, spacing them too far apart”</li><li>“there is not a new update?”</li><li>“We got the the full page, but it is blank.”</li><li>“We can plan it out together, go section by section, then you can build it.”</li><li>“Stop trying to run this.”</li><li>“Are you working on this? You got an update and stopping “thinking”.”</li><li>“I need the actual code to paste in, not a summary.”</li></ul>
+    <p class="note">Private file: private-report.md — not for blogs or X.</p><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s09"><div class="kicker">09 · token burn</div><h1>Session tokens vs analysis tokens.</h1><p class="lede">Estimated from extracted text (session) and digest/tag JSON (analysis). Set SESSION_BENCH_ANALYSIS_TOKENS if you have a real usage number.</p>
+    <div class="statrow">
+      <div class="stat"><div class="n teal">1,054,409</div><div class="l">session tokens (est.) from your logs</div></div>
+      <div class="stat"><div class="n">728,264</div><div class="l">analysis tokens (est.)</div></div>
+      <div class="stat"><div class="n teal">1,782,673</div><div class="l">combined for this run</div></div>
+    </div>
+    <p class="note">USD blanks unless SESSION_BENCH_USD_PER_MTOK is set. Same numbers go in tokens.json and the optional submit.json.</p><div class="foot">session-bench · @BlackWolfNews</div></section><section class="sheet" id="s10"><div class="kicker">10 · steal this</div><h1>If you wanted to run this on your own logs.</h1><p class="lede">Your logs are already on disk. No InfoBlocks required. @BlackWolfNews</p>
+    <pre class="prompt">Go through my local AI-agent session logs. Adjust to the tools I actually use.
+
+Common locations: ~/.claude/projects · ~/.factory/sessions · ~/.codex/sessions · ~/.grok/sessions · ~/.cursor/projects/*/agent-transcripts · Zed threads.db · ~/.local/share/opencode/opencode.db
+
+1. Parse every session into a digest. Drop agent-spawned sub-sessions. Split long chats into episodes. Score from my NEXT message.
+2. Tag task (build/debug/design/content/planning/brainstorm/review/other) and score 1–5 from my replies only. No reply = null.
+3. Batches of ~40. Audit a sample for score inflation.
+4. Rank harness, model, task by avg / win (4–5) / pain (1–2). ★ if n&lt;8.
+5. Public HTML sheets + PNG cards. Private 5-suggestion report. History snapshot for the next status check.
+
+No InfoBlocks required. Silence is not a win.
+</pre>
+    <p class="note">Inspired by @nkgoutham. Silence is not a win. ★ on cells under 8 scored episodes.</p><div class="foot">session-bench · @BlackWolfNews</div></section></body></html>
