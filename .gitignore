@@ -4,3 +4,6 @@ __pycache__/
 run/
 .session-bench/
 .DS_Store
+
+# Graphify regenerable cache (re-built by `graphify update .`; tracked report/html/json stay)
+graphify-out/cache/
